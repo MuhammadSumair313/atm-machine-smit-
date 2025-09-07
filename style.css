@@ -1,0 +1,82 @@
+/* ========== Base ========== */
+:root {
+--bg: #0f172a; /* slate-900 */
+--card: #111827; /* gray-900 */
+--muted: #94a3b8; /* slate-400 */
+--text: #e5e7eb; /* gray-200 */
+--primary: #10b981; /* emerald-500 */
+--danger: #ef4444; /* red-500 */
+--accent: #22d3ee; /* cyan-400 */
+}
+* { box-sizing: border-box; }
+.hidden { display: none; }
+
+
+h2 { margin: 6px 0 14px; font-size: 1.3rem; }
+.msg { min-height: 22px; color: var(--muted); margin-top: 8px; }
+.hint { color: var(--muted); font-size: 0.85rem; margin: 6px 0 0; }
+
+
+/* ========== Inputs & Buttons ========== */
+.pin-input {
+width: 100%;
+padding: 12px 14px;
+border-radius: 12px;
+border: 1px solid rgba(255,255,255,0.15);
+background: #0b1020;
+color: var(--text);
+text-align: center;
+letter-spacing: 6px;
+font-size: 1.2rem;
+}
+
+
+.keypad {
+margin-top: 12px;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 10px;
+}
+.keypad button,
+.actions button {
+padding: 12px;
+border: 1px solid rgba(255,255,255,0.12);
+background: #0b1020;
+color: var(--text);
+border-radius: 12px;
+cursor: pointer;
+transition: transform 0.05s ease, background 0.2s ease;
+font-weight: 600;
+}
+.keypad button:active,
+.actions button:active { transform: translateY(1px); }
+.primary { background: rgba(16,185,129,0.15); border-color: rgba(16,185,129,0.35); }
+.danger { background: rgba(239,68,68,0.12); border-color: rgba(239,68,68,0.35); }
+
+
+.actions {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 10px;
+margin-top: 12px;
+}
+
+
+/* ========== Balance box & list ========== */
+.balance-box {
+display: flex; align-items: center; justify-content: space-between;
+background: #0a1f63; border: 1px solid rgba(255,255,255,0.12);
+padding: 12px 14px; border-radius: 12px; color: var(--muted);
+}
+.balance-box strong { color: var(--text); font-size: 1.1rem; }
+
+
+.mini-list { list-style: none; padding: 0; margin: 10px 0 0; }
+.mini-list li {
+display: flex; justify-content: space-between; align-items: center;
+padding: 10px 12px; margin-bottom: 8px;
+background: #13598e; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px;
+}
+.mini-list .amt { font-weight: 700; }
+.mini-list .type--withdraw { color: var(--danger); }
+.mini-list .type--deposit { color: var(--primary); }

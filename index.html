@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+<script src="app.js"></script>
+
+</head>
+<body>
+<div class<="atm">
+<header class="atm__header">
+<div class="brand">MyBank <span>ATM</span></div>
+</header>
+<!-- LOGIN SCREEN -->
+<section id="login-screen" class="card">
+<h2>Enter PIN</h2>
+<input id="pin-input" class="pin-input" type="password" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="••••" aria-label="PIN" />
+<div class="keypad" aria-label="PIN keypad">
+<button data-key="1">1</button>
+<button data-key="2">2</button>
+<button data-key="3">3</button>
+<button data-key="4">4</button>
+<button data-key="5">5</button>
+<button data-key="6">6</button>
+<button data-key="7">7</button>
+<button data-key="8">8</button>
+<button data-key="9">9</button>
+<button data-action="clear">C</button>
+<button data-key="0">0</button>
+<button id="pin-submit" class="primary">OK</button>
+</div>
+<p class="hint" aria-live="polite">Demo PIN: <code>1234</code></p>
+<p id="login-msg" class="msg" aria-live="polite"></p>
+</section>
+<!-- MENU SCREEN -->
+<button data-key="4">4</button>
+<button data-key="5">5</button>
+<button data-key="6">6</button>
+<button data-key="7">7</button>
+<button data-key="8">8</button>
+<button data-key="9">9</button>
+<button data-action="clear">C</button>
+<button data-key="0">0</button>
+<button id="pin-submit" class="primary">OK</button>
+</div>
+<p class="hint" aria-live="polite">Demo PIN: <code>1234</code></p>
+<p id="login-msg" class="msg" aria-live="polite"></p>
+</section>
+
+
+
+
+<!-- MENU SCREEN -->
+<section id="menu-screen" class="card hidden">
+<h2>Welcome</h2>
+<div class="balance-box">
+<span>Current Balance</span>
+<strong id="balance-text">—</strong>
+</div>
+
+
+
+
+<div class="actions">
+<button id="btn-balance" class="primary">Check Balance</button>
+<button id="btn-withdraw">Withdraw</button>
+<button id="btn-deposit">Deposit</button>
+<button id="btn-mini">Mini Statement</button>
+<button id="btn-logout" class="danger">Logout</button>
+</div>
+
+
+
+
+<div id="message" class="msg" aria-live="polite"></div>
+<ul id="mini-list" class="mini-list"></ul>
+</section>
+
+
+
+
+<footer class="atm__footer">For learning/demo only • No real transactions</footer>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
